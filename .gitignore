@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+build/
+tests/firmware/sim
+tests/firmware/sim.exe
+# Never commit games, BIOS files or saves
+*.iso
+*.chd
+*.cso
+*.zso
+*.bin
+*.p2s
+*.ps2
